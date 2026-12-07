@@ -21,7 +21,16 @@ allowBuilds:
 # parent ships a fixed version.
 overrides:
   # monaco-editor 0.55 (the query editor renders markdown hovers with it).
-  dompurify: ^3.4.16
+  dompurify: ^3.5.1
+  # eslint (dev only).
+  cross-spawn: ^7.1.2
+  # electron-builder > app-builder-lib > @electron/rebuild > node-gyp (packaging only).
+  tar: ^8.0.2
+  node-gyp>undici: ^6.29.1
+  # electron > @electron/get (downloads the Electron binary at install time).
+  '@electron/get>undici': ^7.30.1
+  # vitest (tests only).
+  vite: ^8.3.3
   # exceljs 4.4 (XLSX export). It only calls v4(), which the advisory does not cover, but
   # 11.x has a CommonJS build and the same API for that.
   exceljs>uuid: ^11.1.1
