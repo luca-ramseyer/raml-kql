@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@raml-kql/pack-schema": "workspace:*",
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "files": [
     "dist",
